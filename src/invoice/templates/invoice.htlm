@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="invoice-box">
+        <header>
+            <div class="shop-info">
+                <h1>shop_new</h1>
+                <p>lougbegnona@gmail.com</p>
+                <p>22990877433</p>
+            </div>
+        </header>
+
+        <div class="details">
+            <div class="client">
+                <strong>Informations du client</strong><br>
+                {{description}}
+            </div>
+            <div class="date">
+                <strong>Date de paiement</strong><br>
+                {{date}}
+            </div>
+        </div>
+
+        <table>
+            <tr class="heading">
+                <td>DÉSIGNATIONS</td>
+                <td>QTE</td>
+                <td>PRIX UNITAIRE</td>
+                <td>MONTANT</td>
+            </tr>
+            <tr class="item">
+                <td>{{description}}</td>
+                <td>01</td>
+                <td>{{amount}} FCFA</td>
+                <td>{{amount}} FCFA</td>
+            </tr>
+        </table>
+
+        <div class="total">
+            Total Payé: {{amount}} FCFA
+        </div>
+    </div>
+</body>
+</html>
